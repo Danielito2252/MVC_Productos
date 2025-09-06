@@ -1,0 +1,14 @@
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\bin\Debug\net8.0\MVC_Productos.exe
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\bin\Debug\net8.0\MVC_Productos.deps.json
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\bin\Debug\net8.0\MVC_Productos.runtimeconfig.json
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\bin\Debug\net8.0\MVC_Productos.dll
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\bin\Debug\net8.0\MVC_Productos.pdb
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\obj\Debug\net8.0\MVC_Productos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\obj\Debug\net8.0\MVC_Productos.AssemblyInfoInputs.cache
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\obj\Debug\net8.0\MVC_Productos.AssemblyInfo.cs
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\obj\Debug\net8.0\MVC_Productos.csproj.CoreCompileInputs.cache
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\obj\Debug\net8.0\MVC_Productos.dll
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\obj\Debug\net8.0\refint\MVC_Productos.dll
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\obj\Debug\net8.0\MVC_Productos.pdb
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\obj\Debug\net8.0\MVC_Productos.genruntimeconfig.cache
+C:\Users\Daniel\Documents\Visual Studio 2022\Proyectos\MVC_Productos\obj\Debug\net8.0\ref\MVC_Productos.dll
